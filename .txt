@@ -1,0 +1,9 @@
+Guarda los cambios para el apk
+npm run mobile:sync
+
+
+Abrir Android Studio con el proyecto para Android
+npm run mobile:open:android
+
+
+y ya creas el apk desde adoid studio 

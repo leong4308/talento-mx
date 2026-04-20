@@ -1,0 +1,73 @@
+--- PROFESIONALES DESTACADOS ---
+
+Nombre: Maria Gonzalez
+Correo: maria.gonzalez@talentomx.com
+Contraseña: Password123!
+
+Nombre: Carlos Rivera
+Correo: carlos.rivera@talentomx.com
+Contraseña: Password123!
+
+Nombre: Ana Lopez
+Correo: ana.lopez@talentomx.com
+Contraseña: Password123!
+
+Nombre: Dr. Roberto Meza
+Correo: roberto.meza@talentomx.com
+Contraseña: Password123!
+
+Nombre: Ing. Sofia Castro
+Correo: sofia.castro@talentomx.com
+Contraseña: Password123!
+
+Nombre: Miguel Angel Ruiz
+Correo: miguel.ruiz@talentomx.com
+Contraseña: Password123!
+
+Nombre: Lucía Méndez
+Correo: lucia.mendez@talentomx.com
+Contraseña: Password123!
+
+Nombre: Fernando Soto
+Correo: fernando.soto@talentomx.com
+Contraseña: Password123!
+
+
+--- NUEVOS TALENTOS ---
+
+Nombre: Lic. Luis Torres
+Correo: luis.torres@talentomx.com
+Contraseña: Password123!
+
+Nombre: Ing. Elena Ruiz
+Correo: elena.ruiz@talentomx.com
+Contraseña: Password123!
+
+
+--- CUENTAS DE PRUEBA (FUNCIONALES PARA LOGIN) ---
+
+1. ROL: PROFESIONAL
+   Correo: test.prof@talento.mx
+   Contraseña: Password123!
+
+2. ROL: NUEVO TALENTO (ESTUDIANTE)
+   Correo: test.estudiante@talento.mx
+   Contraseña: Password123!
+
+3. ROL: EMPRESA
+   Correo: test.empresa@talento.mx
+   Contraseña: Password123!
+
+4. ROL: PROVEEDOR DE HERRAMIENTAS
+   Correo: test.herramientas@talento.mx
+   Contraseña: Password123!
+
+
+
+
+
+--loguin 
+Proveedor herramintas y panel de empresa
+
+lgabriel4308@gmail.com
+Lg123414
